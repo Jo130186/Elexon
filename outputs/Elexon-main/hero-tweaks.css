@@ -1,0 +1,15 @@
+.hero-copy {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: clamp(2.9rem, 5vw, 5.75rem);
+  line-height: 1.02;
+}
+
+@media (max-width: 520px) {
+  .hero h1 {
+    font-size: clamp(2.65rem, 13vw, 3.5rem);
+    line-height: 1.04;
+  }
+}
